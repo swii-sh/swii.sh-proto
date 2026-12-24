@@ -1,0 +1,40 @@
+{
+  "description": "Golden test vectors for length-prefixed StreamAuthorizationProof v2 signing.",
+  "domain_separator": "swiish-proof-v2\\x00",
+  "vectors": [
+    {
+      "name": "boundary_ab_c",
+      "session_id": "sess-1",
+      "expires_at": 1900000000,
+      "target_portal": "http://app",
+      "client": {
+        "user_id": "ab",
+        "realm": "c",
+        "claims": {
+          "role": "admin",
+          "email": "u@example.com"
+        }
+      },
+      "node_id": "gw-1",
+      "prev_hops": [],
+      "expected_sha256_hex": "18dadbdd3405e3dadbe00c3e0bdd2b36070b5c55d4152ee0aadaa137d7488495"
+    },
+    {
+      "name": "boundary_a_bc",
+      "session_id": "sess-1",
+      "expires_at": 1900000000,
+      "target_portal": "http://app",
+      "client": {
+        "user_id": "a",
+        "realm": "bc",
+        "claims": {
+          "role": "admin",
+          "email": "u@example.com"
+        }
+      },
+      "node_id": "gw-1",
+      "prev_hops": [],
+      "expected_sha256_hex": "bd4fc83bd60920e00e72cb5a07dc9a8d623437e76ba64028f4ee244820eabc09"
+    }
+  ]
+}
